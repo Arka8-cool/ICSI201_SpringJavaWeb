@@ -1,0 +1,11 @@
+*.exe
+*.zip
+*.rar
+*.tar
+*.mp4
+
+bin/
+obj/
+.vscode/
+.vs/
+node_modules/
